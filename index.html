@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-title" content="Nissyおまかせ">
+<meta http-equiv="Cache-Control" content="no-store">
+<title>Nissy おまかせ再生</title>
+<script>
+(()=>{
+  const urls = [
+    "https://www.youtube.com/watch?v=xwW2-gTQjk8",
+"https://www.youtube.com/watch?v=M3z258pg_-Y",
+"https://www.youtube.com/watch?v=rY3f_c1UPKY",
+"https://www.youtube.com/watch?v=fbBAb9hxmZw",
+"https://www.youtube.com/watch?v=HeOA26MNwes",
+"https://www.youtube.com/watch?v=8w9XqG_f7nM",
+"https://www.youtube.com/watch?v=LsAuOqef5rQ",
+"https://www.youtube.com/watch?v=h_rs8YS5ISc",
+"https://www.youtube.com/watch?v=uK_tkVvaU-g",
+"https://www.youtube.com/watch?v=mi45VSBmbgQ",
+"https://www.youtube.com/watch?v=Y3nKKP6AcIE",
+"https://www.youtube.com/watch?v=4Do788Wk-O0",
+"https://www.youtube.com/watch?v=wHCBt2dG0VE",
+"https://www.youtube.com/watch?v=ESUhsWGdpDQ",
+"https://www.youtube.com/watch?v=WnqVD4qhS0Q",
+"https://www.youtube.com/watch?v=JkiZRXAfvqc",
+"https://www.youtube.com/watch?v=ouf7rXDlkDk",
+"https://www.youtube.com/watch?v=vG_rgBD6uwk",
+"https://www.youtube.com/watch?v=mZ23BLKnA1Y",
+"https://www.youtube.com/watch?v=DLr2-VNXEuU",
+"https://www.youtube.com/watch?v=uQqwi3yD3tU",
+"https://www.youtube.com/watch?v=SESAFvrA8e4",
+"https://www.youtube.com/watch?v=CQ2DdIPdX-A",
+"https://www.youtube.com/watch?v=KqEQFTa_7QM",
+"https://www.youtube.com/watch?v=bzqRB6HVirQ",
+"https://www.youtube.com/watch?v=RI6UkD8kmbE",
+"https://www.youtube.com/watch?v=Pa0GHJqACYM",
+"https://www.youtube.com/watch?v=VKn9APunesw",
+"https://www.youtube.com/watch?v=ofUBI43h77k",
+"https://www.youtube.com/watch?v=R0htLhlftoM",
+"https://www.youtube.com/watch?v=F-Bnj8_wn1A",
+"https://www.youtube.com/watch?v=r8d2FwzWMZ0",
+"https://www.youtube.com/watch?v=lbNb3AxI_4I",
+"https://www.youtube.com/watch?v=7GN0j2VnPIQ",
+"https://www.youtube.com/watch?v=VAnbAgN1yTI",
+"https://www.youtube.com/watch?v=VAnbAgN1yTI",
+"https://www.youtube.com/watch?v=-UJdQMpnUDg",
+"https://www.youtube.com/watch?v=i3Yac45lJR4",
+"https://www.youtube.com/watch?v=w1yr9fMa-jE",
+"https://www.youtube.com/watch?v=crN9s2jXh-E",
+"https://www.youtube.com/watch?v=QhDuG7qOVb8",
+"https://www.youtube.com/watch?v=oP6I2X1GX74",
+"https://www.youtube.com/watch?v=j4d5Ei-t-_4",
+"https://www.youtube.com/watch?v=0aV9lpJ2Zzc",
+"https://www.youtube.com/watch?v=rZWS3Z8kiVM",
+"https://www.youtube.com/watch?v=ZomK1HZ22u0",
+"https://www.youtube.com/watch?v=Sw6-NdL5Crc",
+"https://www.youtube.com/watch?v=rKA2snd_J2U",
+"https://www.youtube.com/watch?v=5QqZDJJr8Ho",
+"https://www.youtube.com/watch?v=peG_RXliLPE",
+"https://www.youtube.com/watch?v=X6xXnGoVEu0",
+"https://www.youtube.com/watch?v=RSwDzKVLsdQ",
+"https://www.youtube.com/watch?v=47D3t86HbXc",
+"https://www.youtube.com/watch?v=lQH8fZr-H6w",
+"https://www.youtube.com/watch?v=P5_gZl9z5Wc",
+"https://www.youtube.com/watch?v=4glGXh50RBg",
+"https://www.youtube.com/watch?v=5CORRTtp7qA",
+"https://www.youtube.com/watch?v=Mj_NgkTmi_U",
+"https://www.youtube.com/watch?v=s8UdJ1p87og",
+"https://www.youtube.com/watch?v=W6qowkyhjQY",
+"https://www.youtube.com/watch?v=anA_AWc7Vb4",
+"https://www.youtube.com/watch?v=xECQTP3XfKE",
+"https://www.youtube.com/watch?v=xECQTP3XfKE",
+"https://www.youtube.com/watch?v=9goshh-VAyE",
+"https://www.youtube.com/watch?v=rVMzMcqqFCk",
+"https://www.youtube.com/watch?v=OUj8_uXXI3U",
+"https://www.youtube.com/watch?v=OUj8_uXXI3U",
+"https://www.youtube.com/watch?v=OUj8_uXXI3U",
+"https://www.youtube.com/watch?v=wjJ5XIHeBL0",
+"https://www.youtube.com/watch?v=EEyEGfOiQ0U",
+"https://www.youtube.com/watch?v=JNdFN8TOXZo",
+"https://www.youtube.com/watch?v=gn7_WKLuQOw",
+"https://www.youtube.com/watch?v=wjJ5XIHeBL0",
+"https://www.youtube.com/watch?v=anA_AWc7Vb4",
+"https://www.youtube.com/watch?v=JPoDeb7tsjc",
+"https://www.youtube.com/watch?v=gn7_WKLuQOw",
+"https://www.youtube.com/watch?v=rIjT5BDKzRo"
+  ];
+
+  const K = 'nissy-random-last';
+  function go() {
+    let last = '';
+    try { last = localStorage.getItem(K) || ''; } catch (e) {}
+
+    const r = new Uint32Array(1);
+    (self.crypto || { getRandomValues: a => { a[0] = Math.random() * 4294967296; return a; } }).getRandomValues(r);
+
+    let i = r[0] % urls.length;
+    if (urls.length > 1 && urls[i] === last) {
+      i = (i + 1 + (r[0] >>> 8) % (urls.length - 1)) % urls.length;
+    }
+
+    const url = urls[i];
+    try { localStorage.setItem(K, url); } catch (e) {}
+    location.replace(url + '&r=' + Date.now().toString(36));
+  }
+
+  go();
+  addEventListener('pageshow', e => { if (e.persisted) go(); });
+})();
+</script>
+</head>
+<body style="font-family:sans-serif;padding:24px;">
+<noscript>JavaScriptをオンにしてください。</noscript>
+</body>
+</html>
